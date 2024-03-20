@@ -34,28 +34,6 @@ class DataFrameParityTests(DataFrameTestsMixin, ReusedConnectTestCase):
     def test_toDF_with_schema_string(self):
         super().test_toDF_with_schema_string()
 
-    def test_to_local_iterator_not_fully_consumed(self):
-        self.check_to_local_iterator_not_fully_consumed()
-
-    def test_to_pandas_for_array_of_struct(self):
-        # Spark Connect's implementation is based on Arrow.
-        super().check_to_pandas_for_array_of_struct(True)
-
-    def test_to_pandas_from_null_dataframe(self):
-        self.check_to_pandas_from_null_dataframe()
-
-    def test_to_pandas_on_cross_join(self):
-        self.check_to_pandas_on_cross_join()
-
-    def test_to_pandas_from_empty_dataframe(self):
-        self.check_to_pandas_from_empty_dataframe()
-
-    def test_to_pandas_with_duplicated_column_names(self):
-        self.check_to_pandas_with_duplicated_column_names()
-
-    def test_to_pandas_from_mixed_dataframe(self):
-        self.check_to_pandas_from_mixed_dataframe()
-
     def test_toDF_with_string(self):
         super().test_toDF_with_string()
 
