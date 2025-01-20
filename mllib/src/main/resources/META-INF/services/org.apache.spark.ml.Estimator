@@ -35,3 +35,7 @@ org.apache.spark.ml.regression.GBTRegressor
 # clustering
 org.apache.spark.ml.clustering.KMeans
 org.apache.spark.ml.clustering.BisectingKMeans
+
+
+# recommendation
+org.apache.spark.ml.recommendation.ALS
